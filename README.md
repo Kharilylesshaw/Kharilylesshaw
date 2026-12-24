@@ -7,6 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khari-lyles)
 [![Gmail](https://img.shields.io/badge/Gmail-lylesshaw%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lylesshaw@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/Kharilylesshaw?label=Follow&style=for-the-badge&color=0B1D3A&logo=github&logoColor=white)](https://github.com/Kharilylesshaw)
+![Profile views](https://komarev.com/ghpvc/?username=Kharilylesshaw&label=Profile%20views&color=1B4F72&style=flat)
 
 </div>
 
@@ -15,6 +16,14 @@
 Hi, I'm **Khari Lyles-Shaw** — an entry-level software developer and IT support professional based in **Arlington, Virginia**, working toward my Associate of Applied Science in Computer Science at Southern New Hampshire University (57 credits completed, GPA 3.0, one course to go).
 
 Before tech, I spent six years in customer-facing work — sales, food service, logistics, and roofing crews. That taught me the part of engineering that doesn't show up in code: showing up reliably, communicating clearly under pressure, and treating the person on the other side of the ticket or the screen with patience and respect.
+
+## Currently
+
+- 🔭 Building Java/Python/C++/SQL projects and IT support skills
+- 🌱 Finishing my AAS in Computer Science at SNHU — one course to go
+- 💬 Ask me about JUnit testing, relational databases, or Tier 1 support
+- 📫 Reach me at [lylesshaw@gmail.com](mailto:lylesshaw@gmail.com)
+- ⚡ Fun fact: six years of customer-facing work before tech — patience is a feature, not a bug
 
 ## Tech Stack
 
@@ -36,6 +45,15 @@ Before tech, I spent six years in customer-facing work — sales, food service, 
 
 </div>
 
+## Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/Kharilylesshaw/CS320-Software-Test-Automation-QA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kharilylesshaw&repo=CS320-Software-Test-Automation-QA&theme=tokyonight&hide_border=true" alt="CS320 Software Test Automation & QA" /></a>
+<a href="https://github.com/Kharilylesshaw/CS300-DSA-Analysis-Design"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kharilylesshaw&repo=CS300-DSA-Analysis-Design&theme=tokyonight&hide_border=true" alt="CS300 Data Structures & Algorithms" /></a>
+
+</div>
+
 ## Coursework on GitHub
 
 | Repository | Focus |
@@ -54,6 +72,14 @@ Before tech, I spent six years in customer-facing work — sales, food service, 
 <img src="https://github-readme-stats.vercel.app/api?username=Kharilylesshaw&show_icons=true&theme=tokyonight&hide_border=true" alt="Khari's GitHub stats" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kharilylesshaw&layout=compact&theme=tokyonight&hide_border=true" alt="Khari's most used languages" height="165" />
 
+<br />
+
+<img src="https://streak-stats.demolab.com?user=Kharilylesshaw&theme=tokyonight&hide_border=true" alt="Khari's GitHub streak" />
+
+<br />
+
+<img src="https://ghchart.rshah.org/1B4F72/Kharilylesshaw" alt="Khari's contribution activity graph" width="100%" />
+
 </div>
 
 ## Beyond the Keyboard
@@ -69,6 +95,8 @@ Martial arts and taekwondo, guitar, hackathons, algorithmic problem-solving, com
 Available seven days, any hours. Work authorized in the United States, no sponsorship required. Thanks for stopping by — I'd welcome the chance to talk about how I can contribute to your team.
 
 <div align="center">
+
+*"First, solve the problem. Then, write the code." — John Johnson*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B4F72,100:0B1D3A&height=100&section=footer" alt="" width="100%" />
 
